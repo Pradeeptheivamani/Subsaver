@@ -1,0 +1,380 @@
+{
+  "services": [
+    {
+      "slug": "netflix",
+      "name": "Netflix",
+      "category": "OTT",
+      "pricingUrl": "https://help.netflix.com/en/node/24926",
+      "plans": [
+        {
+          "planId": "netflix-mobile",
+          "name": "Mobile",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "480p, phone and tablet only, 1 screen",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "netflix-basic",
+          "name": "Basic",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "720p HD, phone, tablet, laptop and TV, 1 screen",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "netflix-standard",
+          "name": "Standard",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "1080p Full HD, 2 screens",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "netflix-premium",
+          "name": "Premium",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "4K Ultra HD + HDR, spatial audio, 4 screens",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "amazon-prime",
+      "name": "Amazon Prime",
+      "category": "OTT",
+      "pricingUrl": "https://www.amazon.in/amazonprime",
+      "plans": [
+        {
+          "planId": "prime-monthly",
+          "name": "Monthly",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Prime Video, free fast delivery, Prime Music",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "prime-annual",
+          "name": "Annual",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "Prime Video, free fast delivery, Prime Music",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "prime-lite-annual",
+          "name": "Prime Lite (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "Free delivery, Prime Video on mobile and TV in HD (with ads)",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "prime-shopping-edition",
+          "name": "Prime Shopping Edition (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "Shopping and delivery benefits only (no video/music)",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "jiohotstar",
+      "name": "JioHotstar",
+      "category": "OTT",
+      "pricingUrl": "https://www.hotstar.com/in/paywall",
+      "plans": [
+        {
+          "planId": "hotstar-super-annual",
+          "name": "Super (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "Full HD 1080p, 2 devices, with ads",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "hotstar-premium-monthly",
+          "name": "Premium (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "4K Ultra HD, 4 devices, ad-free movies and shows",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "hotstar-premium-annual",
+          "name": "Premium (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "4K Ultra HD, 4 devices, ad-free movies and shows",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "spotify",
+      "name": "Spotify",
+      "category": "Music",
+      "pricingUrl": "https://www.spotify.com/in-en/premium/",
+      "plans": [
+        {
+          "planId": "spotify-mini",
+          "name": "Mini",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "1 mobile account, 30 downloads",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "spotify-individual-monthly",
+          "name": "Individual (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "1 premium account, ad-free, offline listening",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "spotify-individual-annual",
+          "name": "Individual (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "1 premium account prepaid for 1 year",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "spotify-duo",
+          "name": "Duo",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "2 premium accounts for couples under one roof",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "spotify-family",
+          "name": "Family",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Up to 6 premium accounts for family living together",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "spotify-student",
+          "name": "Student",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Discount for verified university students",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "youtube-premium",
+      "name": "YouTube Premium",
+      "category": "OTT",
+      "pricingUrl": "https://www.youtube.com/premium",
+      "plans": [
+        {
+          "planId": "youtube-individual-monthly",
+          "name": "Individual (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Ad-free videos, background play, YouTube Music included",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "youtube-individual-annual",
+          "name": "Individual (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "12-month non-recurring prepaid plan",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "youtube-family",
+          "name": "Family (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Up to 5 family members (ages 13+) in same household",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "youtube-student",
+          "name": "Student (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Verified students only, renewed annually",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "sonyliv",
+      "name": "SonyLIV",
+      "category": "OTT",
+      "pricingUrl": "https://www.sonyliv.com/subscription",
+      "plans": [
+        {
+          "planId": "sonyliv-mobile-annual",
+          "name": "Mobile Only (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "1 mobile screen, 720p HD",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "sonyliv-premium-monthly",
+          "name": "Premium (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "All content, live sports, 2 screens, 1080p Full HD",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "sonyliv-premium-annual",
+          "name": "Premium (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "All content, live sports, 2 screens, 1080p Full HD",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "zee5",
+      "name": "Zee5",
+      "category": "OTT",
+      "pricingUrl": "https://www.zee5.com/myaccount/subscription",
+      "plans": [
+        {
+          "planId": "zee5-premium-hd-annual",
+          "name": "Premium HD (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "Full HD 1080p, 2 screens, ad-free movies & shows",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "zee5-premium-4k-annual",
+          "name": "Premium 4K (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "4K Ultra HD + Dolby Atmos, 4 screens",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "apple-one",
+      "name": "Apple One",
+      "category": "Cloud",
+      "pricingUrl": "https://www.apple.com/in/apple-one/",
+      "plans": [
+        {
+          "planId": "apple-one-individual",
+          "name": "Individual",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Apple Music, Apple TV+, Apple Arcade, 50 GB iCloud+",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "apple-one-family",
+          "name": "Family",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Apple Music, Apple TV+, Apple Arcade, 200 GB iCloud+, share with up to 5 people",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "google-one",
+      "name": "Google One",
+      "category": "Cloud",
+      "pricingUrl": "https://one.google.com/about/plans",
+      "plans": [
+        {
+          "planId": "google-one-basic-monthly",
+          "name": "Basic 100 GB (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "100 GB storage for Drive, Gmail, Photos, share with 5 others",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "google-one-basic-annual",
+          "name": "Basic 100 GB (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "100 GB storage prepaid for 1 year",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "google-one-standard-monthly",
+          "name": "Standard 200 GB (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "200 GB storage for Drive, Gmail, Photos, share with 5 others",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "google-one-standard-annual",
+          "name": "Standard 200 GB (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "200 GB storage prepaid for 1 year",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "google-one-premium-monthly",
+          "name": "Premium 2 TB (Monthly)",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "2 TB storage + premium Google Workspace features",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "google-one-premium-annual",
+          "name": "Premium 2 TB (Annual)",
+          "price": null,
+          "cycle": "yearly",
+          "notes": "2 TB storage prepaid for 1 year",
+          "lastVerifiedAt": null
+        }
+      ]
+    },
+    {
+      "slug": "chatgpt",
+      "name": "ChatGPT",
+      "category": "Other",
+      "pricingUrl": "https://openai.com/chatgpt/pricing",
+      "plans": [
+        {
+          "planId": "chatgpt-plus",
+          "name": "Plus",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Access to advanced models, web browsing, DALL-E, higher limits",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "chatgpt-pro",
+          "name": "Pro",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Unlimited access to top-tier reasoning models and research tools",
+          "lastVerifiedAt": null
+        },
+        {
+          "planId": "chatgpt-team",
+          "name": "Team",
+          "price": null,
+          "cycle": "monthly",
+          "notes": "Higher message caps, admin console, workspace data excluded from training",
+          "lastVerifiedAt": null
+        }
+      ]
+    }
+  ]
+}
